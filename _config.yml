@@ -104,7 +104,7 @@ theme: solar
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:HilariousJon/Nuvole.github.io.git
+  repo: git@github.com:HilariousJon/HilariousJon.github.io.git
   branch: main
   message: "chore: site updated at {{ now('YYYY-MM-DD HH:mm:ss') }}"
 
